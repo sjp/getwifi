@@ -19,8 +19,8 @@
   },
   "dependencies": {
     "@picocss/pico": "^2.1.1",
-    "@preact/signals": "^2.11.4",
-    "preact": "^11.2.0",
+    "@preact/signals": "^2.12.0",
+    "preact": "^11.3.0",
     "preact-iso": "^2.12.2",
     "qrcode.react": "^4.2.0",
     "react": "npm:@preact/compat@^18.3.2",
@@ -32,12 +32,12 @@
     "@testing-library/preact": "^3.2.6",
     "@vitest/coverage-v8": "^5.1.2",
     "happy-dom": "^21.0.4",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2007",
-    "sass-embedded": "^1.108.2",
+    "sass-embedded": "^1.109.0",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vitest": "^5.0.1"
   }
 }
